@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <Heading :name="name" :email="email" :address="address"></Heading>
+
+        <button @click="transferInfo" type="button"
+            class=" border border-green-600 bg-green-400 px-5 py-[2px] hover:text-green-700 transition duration-300 ease-in-out cursor-pointer mt-4">Submit
+        </button>
+        <second-form :name2="name2" :email2="email2" :address2="address2"></second-form>
+    </div>
+    <script src="friday.js"></script>
+</body>
+
+</html>
